@@ -1,4 +1,3 @@
-# ownCloud mount point for syncing
 Even when backupd doesn't come with cloud-ready capabilities, it isn't that hard to integrate with some services. One of them is ownCloud through its built-in WebDAV implementation.
 ## Requirements
 * An account on an ownCloud service (some providers offers free or super cheap plans)
