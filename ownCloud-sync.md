@@ -2,10 +2,14 @@ Even when backupd doesn't come with cloud-ready capabilities, it isn't that hard
 ## Requirements
 * An account on an ownCloud service (some providers offers free or super cheap plans)
 * davfs2 - needed to mounting the network folder on your PC
+
 ## Procedure
 For this example, I used the _Cloud_ that [OpenMailBox](http://openmailbox.org/) includes with their email accounts (it's free!).
+
 * Install the davfs2 module
+
 * Add yourself to network group (where username is replaced with your username): ```usermod -a -G network username ```
+
 * Edit ```/etc/fstab```, adding your mount point:
    E.g., 
 ```bash
